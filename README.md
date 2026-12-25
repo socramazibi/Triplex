@@ -1,2 +1,5 @@
 # Triplex
-Consulta triplex once, no es una página oficial
+Tríplex sorteo once
+
+
+https://socramazibi.github.io/Triplex/
