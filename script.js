@@ -40,7 +40,7 @@ function parseInputDate(value) {
 function slugForDate(value) {
   const date = parseInputDate(value);
 
-  return `${date.getDate()}-${MONTHS[date.getMonth()]}-${date.getFullYear()}`;
+  return `${pad(date.getDate())}-${MONTHS[date.getMonth()]}-${date.getFullYear()}`;
 }
 
 function formatDate(value) {
